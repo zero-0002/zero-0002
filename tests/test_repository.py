@@ -7,6 +7,8 @@ import re
 from pathlib import Path
 
 
+import utils.transport
+import utils.session
 class TestRepositoryStructure:
     """Verify repository structure and required files."""
     
